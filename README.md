@@ -96,6 +96,7 @@
 
 ## Manual testing
 ## Automation testing
+- [Agent QA](https://github.com/vostride/agent-qa) - CLI và MCP server có mã nguồn công khai (source-available) cho QA ứng dụng web/mobile bằng các ca kiểm thử ngôn ngữ tự nhiên; gói phần mềm không thu phí, nhưng nhà cung cấp model, trình duyệt hoặc thiết bị được cấu hình có thể tính phí.
 ## API testing
 ## SQL testing
 ## Mobile testing
